@@ -5,24 +5,34 @@
 <style>body{font-family:sans-serif;max-width:700px;margin:2em auto;padding:0 1em;line-height:1.5}</style></head>
 <body>
 <h1>Libreta Docente - Política de privacidad</h1>
-<p>Libreta Docente es una libreta de clases para docentes, gratuita, para Android y computadora. Es una app independiente, no oficial de la DGCyE. Última actualización: diciembre de 2026.</p>
+<p>Libreta Docente es una libreta de clases para docentes, gratuita, para Android y computadora. Es una app independiente, no oficial de la DGCyE. Última actualización: diciembre de 2026 (versión 6.4).</p>
+<p>El uso de la app también se rige por los <a href="terminos.html">Términos y condiciones</a>.</p>
 <h2>Qué datos guarda</h2>
-<p>Los cursos, alumnos, asistencia, calificaciones, anotaciones, constancias, formularios y datos de escuelas que cargue cada docente. Estos datos se guardan en el propio celular o computadora del docente. En el celular quedan cifrados.</p>
-<h2>Google Drive</h2>
-<p>Si el docente toca "Dar permiso", la app guarda una copia de sus datos en su propio Google Drive, para tenerlos en el celular y en la compu. La app solo puede ver los archivos que ella misma creó (permiso drive.file); no puede ver ningún otro archivo del Drive.</p>
+<p>Los cursos, alumnos, asistencia, calificaciones, anotaciones, constancias, formularios y datos de escuelas que cargue cada docente. Estos datos se guardan en el propio celular o computadora del docente, <b>cifrados</b>: en el celular, con una clave protegida por el sistema Android; en la computadora, con la contraseña que elige el docente.</p>
+<p>El docente decide qué datos de sus alumnos carga, y es responsable de cargar solo los necesarios para su tarea y de respetar la Ley 25.326 de Protección de Datos Personales y las indicaciones de su escuela y de la DGCyE. Para ayudar, en el nombre de los alumnos la app no deja escribir números (así no se carga el DNI ni la dirección), y recomienda no anotar datos de salud en las observaciones.</p>
+<h2>PIN, contraseña de copias y huella</h2>
+<p>La app del celular se abre con un PIN. Las copias de seguridad se protegen con una <b>contraseña de copias</b> que crea el docente. El PIN y la contraseña quedan guardados cifrados solo en el celular: el autor no los conoce y no puede recuperarlos. Si el docente crea un <b>código de recuperación</b> (opcional), ese código queda guardado cifrado solo en su celular o compu, y cada copia lleva la contraseña de copias cifrada con ese código, para poder abrirla si se olvida la contraseña. El autor tampoco conoce ese código. Si el docente usa la huella o el bloqueo de pantalla para crear un PIN nuevo, esa comprobación la hace Android: la app no recibe ni guarda la huella.</p>
+<h2>Copias de seguridad y Google Drive</h2>
+<p>Las copias que el docente guarda o se manda (por WhatsApp, mail o Drive) y el archivo para usar la Libreta en la compu van <b>cifrados con la contraseña de copias</b>. Si el docente toca "Dar permiso", la app guarda una copia cifrada en su propio Google Drive, para tenerla en el celular y en la compu. La app solo puede ver los archivos que ella misma creó (permiso drive.file); no puede ver ningún otro archivo del Drive.</p>
+<p>Si el docente pasa un curso a un suplente, el archivo lleva solo ese curso (sin observaciones de los alumnos) y va cifrado con la contraseña que elige el docente; el docente decide a quién se lo manda.</p>
+<p>Los archivos que el docente saca de la app (copias, planillas, PDF, el archivo para la compu) y los mensajes que manda quedan bajo su responsabilidad.</p>
 <h2>Permisos del celular</h2>
 <ul>
 <li><b>Fotos y archivos:</b> solo los que el docente elige (por ejemplo, la foto de una lista de alumnos, una constancia o un formulario). La lectura del texto de las fotos se hace adentro del celular, sin internet; las fotos de las listas no se guardan.</li>
 <li><b>Contactos:</b> solo el contacto que el docente elige, para cargar un teléfono. La app no lee la agenda.</li>
-<li><b>Notificaciones:</b> para los recordatorios que el docente activa (por ejemplo, el día antes de una evaluación).</li>
-<li><b>Internet:</b> solo para la copia en Google Drive (si el docente la activa) y para fijarse si hay una versión nueva. No se envían datos de alumnos a ningún otro lado.</li>
+<li><b>Portapapeles:</b> solo cuando el docente toca pegar (por ejemplo, un número copiado de WhatsApp), la app lee lo copiado para ponerlo en el formulario. No lo guarda aparte ni lo envía.</li>
+<li><b>Dictado por voz:</b> si el docente usa el micrófono para dictar, el reconocimiento de voz lo hace el servicio de voz del celular (por ejemplo, el de Google), según la configuración del propio celular. La app solo recibe el texto.</li>
+<li><b>Huella o bloqueo de pantalla:</b> solo para crear un PIN nuevo si el docente se lo olvida.</li>
+<li><b>Notificaciones:</b> para los recordatorios que el docente activa (por ejemplo, el día antes de una evaluación). Con el celular bloqueado no muestran detalles.</li>
+<li><b>Internet:</b> solo para la copia en Google Drive (si el docente la activa) y para fijarse si hay una versión nueva (se lee un número en libretadocente.github.io y Google Play avisa las actualizaciones). No se envían datos de alumnos a ningún otro lado.</li>
+<li><b>Lectura de texto de fotos (Google ML Kit):</b> la lectura se hace dentro del celular, pero esta herramienta de Google le envía a Google datos técnicos de funcionamiento: marca y modelo del celular, versión de Android, versión de la app, un identificador de la instalación, tiempos de respuesta, tamaño de la imagen y códigos de error. Google los usa para diagnóstico y para mejorar la herramienta, y dice que no los pasa a terceros. <b>Nunca se envían las fotos, el texto leído ni los nombres de los alumnos.</b> Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</li>
 </ul>
 <h2>Mails y mensajes</h2>
 <p>Cuando el docente manda una constancia por mail o un mensaje por WhatsApp, la app solo prepara el mensaje: lo envía el propio docente desde su app de mail o de WhatsApp.</p>
 <h2>Quién ve los datos</h2>
-<p>Solo el docente. Los datos no se mandan a ningún servidor del autor ni a terceros, no se venden ni se usan para publicidad. El autor de la app no tiene acceso a ellos. La app no tiene publicidad ni estadísticas de uso.</p>
+<p>Solo el docente. Los datos no se mandan a ningún servidor del autor ni a terceros, no se venden ni se usan para publicidad. El autor de la app no tiene acceso a ellos. La app no tiene publicidad ni estadísticas de uso propias; la única excepción son los datos técnicos que envía la herramienta de Google para leer fotos (ver más arriba).</p>
 <h2>Cómo borrar los datos</h2>
-<p>Borrando la app y, si se usó Drive, borrando la copia desde Google Drive. El permiso se puede quitar en myaccount.google.com/permissions.</p>
+<p>Borrando la app y, si se usó Drive, borrando la copia desde Google Drive. El permiso se puede quitar en myaccount.google.com/permissions. En la compu, se borran desde la pantalla de la contraseña ("Me olvidé la contraseña") o borrando los datos del sitio en el navegador.</p>
 <h2>Contacto</h2>
 <p>sebamartinese@gmail.com</p>
 </body></html>
