@@ -3,24 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Libreta Docente · Descargando…</title>
-<meta http-equiv="refresh" content="1; url=https://drive.google.com/file/d/1XR4CeTgAiG6ZqawVWGoCShnG8WAqmF4o/view">
+<title>Bajar la Libreta Docente</title>
+<meta name="description" content="Libreta Docente: app gratis para profes de escuelas secundarias, técnicas y CENS de la Provincia de Buenos Aires.">
 <style>
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f6f3ee;color:#2b2b2b;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
-main{max-width:420px;padding:24px}
-h1{font-size:1.5rem;margin:0 0 8px}
-p{line-height:1.5;margin:8px 0}
-a.boton{display:inline-block;margin:16px 0;padding:14px 28px;background:#4B2607;color:#fff;text-decoration:none;border-radius:12px;font-size:1.1rem;font-weight:600}
-.nota{font-size:.9rem;color:#666}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef1f8;color:#1d2233;line-height:1.5}
+header{background:#18224f;color:#fff;text-align:center;padding:28px 20px 24px}
+header h1{margin:0;font-size:1.6rem}
+header p{margin:6px 0 0;opacity:.85;font-size:.95rem}
+main{max-width:460px;margin:0 auto;padding:20px 16px 40px}
+.intro{margin:0 0 18px}
+.paso{background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.paso h2{margin:0 0 6px;font-size:1.1rem;display:flex;gap:10px;align-items:center}
+.num{flex:none;width:28px;height:28px;border-radius:50%;background:#2340c8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.95rem}
+.paso p{margin:6px 0}
+a.boton{display:block;text-align:center;margin:10px 0 2px;padding:13px 16px;background:#2340c8;color:#fff;text-decoration:none;border-radius:12px;font-weight:600;font-size:1.05rem}
+a.boton.sec{background:#fff;color:#2340c8;border:2px solid #2340c8}
+.ojo{background:#fff6dc;border-left:4px solid #e0a800;border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:.95rem}
+.ayuda{font-size:.9rem;color:#4a5068}
+footer{text-align:center;font-size:.85rem;color:#4a5068;padding:0 16px 30px}
+footer a{color:#2340c8}
+/* qué parte se ve: la de la prueba o la de la tienda (se elige en la etiqueta body, más abajo) */
+.PRUEBA .solo-tienda,.TIENDA .solo-prueba{display:none}
 </style>
 </head>
-<body>
+<!--
+  ===================================================================
+  PARA CAMBIAR CUANDO LA APP PASE A PRODUCCIÓN (salga de la prueba):
+  en la línea de abajo, cambiá la palabra PRUEBA por TIENDA
+  (la línea queda: body class="TIENDA") y guardá con "Commit changes".
+  Para volver atrás, poné PRUEBA otra vez.
+  ===================================================================
+-->
+<body class="PRUEBA">
+<header>
+  <h1>📒 Libreta Docente</h1>
+  <p>Secundaria · Provincia de Buenos Aires</p>
+</header>
 <main>
-<h1>Libreta Docente</h1>
-<p>Descargando…</p>
-<a class="boton" href="https://drive.google.com/file/d/1XR4CeTgAiG6ZqawVWGoCShnG8WAqmF4o/view">Bajar la app</a>
-<p class="nota">Si no pasa nada, tocá el botón. Google puede avisar que no puede revisar el archivo: tocá <b>“Descargar de todos modos”</b>.</p>
+  <p class="intro">App <b>gratis</b> para profes de escuelas secundarias, técnicas y CENS de la Provincia de Buenos Aires: asistencia, calificaciones, temas, intensificación y más. Funciona sin internet y los datos quedan en tu celular.</p>
+
+  <div class="solo-prueba">
+    <div class="ojo">Por ahora está <b>en prueba</b> en la Play Store. Hacé los 3 pasos <b>con tu cuenta de Gmail</b> (la de abc.gob.ar no sirve).</div>
+
+    <div class="paso">
+      <h2><span class="num">1</span> Unite al grupo de prueba</h2>
+      <p>Entrá y tocá <b>“Unirse al grupo”</b>.</p>
+      <a class="boton" href="https://groups.google.com/g/probadores-libreta-docente">Unirme al grupo</a>
+    </div>
+
+    <div class="paso">
+      <h2><span class="num">2</span> Aceptá la prueba</h2>
+      <p>Tocá <b>“Convertirse en verificador”</b> (o “Become a tester”).</p>
+      <a class="boton" href="https://play.google.com/apps/testing/com.sebastian.libreta">Aceptar la prueba</a>
+    </div>
+
+    <div class="paso">
+      <h2><span class="num">3</span> Bajala de la Play Store</h2>
+      <p>Tocá <b>“Instalar”</b>.</p>
+      <a class="boton" href="https://play.google.com/store/apps/details?id=com.sebastian.libreta">Abrir en la Play Store</a>
+      <p class="ayuda">Si dice <b>“No se encontró el elemento”</b>: fijate que la Play Store esté abierta con tu Gmail (tocá tu foto arriba a la derecha y cambiá de cuenta) y esperá unos minutos después del paso 2.</p>
+    </div>
+  </div>
+
+  <div class="solo-tienda">
+    <div class="paso">
+      <h2>📲 Bajala de la Play Store</h2>
+      <p>Tocá el botón y después <b>“Instalar”</b>.</p>
+      <a class="boton" href="https://play.google.com/store/apps/details?id=com.sebastian.libreta">Abrir en la Play Store</a>
+    </div>
+  </div>
+
+  <div class="paso">
+    <h2>💻 También en la compu</h2>
+    <p>Se abre desde el navegador, sin instalar nada.</p>
+    <a class="boton sec" href="https://libretadocente.github.io/">Abrir la versión para compu</a>
+  </div>
 </main>
-<script>setTimeout(function(){location.replace("https://drive.google.com/file/d/1XR4CeTgAiG6ZqawVWGoCShnG8WAqmF4o/view");},800);</script>
+<footer>
+  App independiente, no oficial de la DGCyE.<br>
+  <a href="https://libretadocente.github.io/privacidad.html">Privacidad</a> · <a href="https://libretadocente.github.io/terminos.html">Términos</a>
+</footer>
 </body>
 </html>
